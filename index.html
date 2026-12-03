@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Priyansh's portfolio: a first-year Computer Science Engineering student exploring software, AI and cloud computing.">
+  <title>Priyansh | Computer Science Student</title>
+
+  <!-- Poppins is the page's modern display and body typeface. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky site header: flexbox keeps the name and navigation aligned. -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Priyansh, home">Priyansh<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero: a two-column flex layout that stacks on small screens. -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Curious mind. Builder in progress.</p>
+          <h1 id="hero-title">Hi, I'm <span>Priyansh.</span></h1>
+          <h2>Computer Science Engineering Student</h2>
+          <p class="hero-intro">I’m exploring how software, artificial intelligence and emerging technology can solve everyday problems. I enjoy learning by building, experimenting and turning ideas into useful experiences.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View My Projects <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#contact">Contact Me <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero-note">Currently learning, creating and improving one project at a time.</p>
+        </div>
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <img src="images/profile.svg" alt="Illustrated profile portrait representing Priyansh, a computer science student">
+            <span class="portrait-orbit orbit-one" aria-hidden="true"></span>
+            <span class="portrait-orbit orbit-two" aria-hidden="true"></span>
+          </div>
+          <div class="floating-chip chip-code" aria-hidden="true"><span>&lt;/&gt;</span> building ideas</div>
+          <div class="floating-chip chip-spark" aria-hidden="true"><span>✦</span> always learning</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span aria-hidden="true">↓</span> Scroll to explore</a>
+    </section>
+
+    <!-- About section: a second use of the same profile artwork. -->
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <div class="about-image-wrap">
+          <div class="about-image-accent" aria-hidden="true"></div>
+          <img class="about-image" src="images/profile.svg" alt="Illustrated portrait of Priyansh with a blue and violet background">
+          <span class="image-caption">A little about me</span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">01 / About</p>
+          <h2 class="section-title" id="about-title">Learning today.<br><span>Building for tomorrow.</span></h2>
+          <p>I’m a first-year Computer Science Engineering student with a growing interest in software development, artificial intelligence and cloud computing. I enjoy learning programming concepts, exploring how technology works and building useful solutions along the way.</p>
+          <p>For me, each new idea is a chance to ask better questions, practice a skill and make something a little more helpful than before.</p>
+          <a class="text-link" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skill cards use a responsive CSS grid. -->
+    <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">02 / Skills</p>
+          <h2 class="section-title" id="skills-title">Tools I’m learning <span>&amp; using.</span></h2>
+          <p class="section-description">A growing toolkit for turning curiosity into things that work.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-icon icon-html" aria-hidden="true">&lt;/&gt;</span><h3>HTML</h3><p>Semantic page structure</p></article>
+          <article class="skill-card"><span class="skill-icon icon-css" aria-hidden="true">✦</span><h3>CSS</h3><p>Layouts and visual design</p></article>
+          <article class="skill-card"><span class="skill-icon icon-js" aria-hidden="true">JS</span><h3>JavaScript</h3><p>Interactive web basics</p></article>
+          <article class="skill-card"><span class="skill-icon icon-python" aria-hidden="true">Py</span><h3>Python</h3><p>Programming fundamentals</p></article>
+          <article class="skill-card"><span class="skill-icon icon-cpp" aria-hidden="true">C++</span><h3>C++</h3><p>Logic and problem solving</p></article>
+          <article class="skill-card"><span class="skill-icon icon-git" aria-hidden="true">⌘</span><h3>Git &amp; GitHub</h3><p>Version control workflow</p></article>
+          <article class="skill-card"><span class="skill-icon icon-solve" aria-hidden="true">◎</span><h3>Problem Solving</h3><p>Breaking ideas into steps</p></article>
+        </div>
+
+        <!-- Accessible skills table with clear headers and alternating rows. -->
+        <div class="table-card">
+          <div class="table-heading"><div><p class="eyebrow">Current learning snapshot</p><h3>Technical skills &amp; learning levels</h3></div><span class="table-mark" aria-hidden="true">↗</span></div>
+          <div class="table-scroll">
+            <table>
+              <caption class="visually-hidden">Technical skills and current learning levels</caption>
+              <thead><tr><th scope="col">Skill</th><th scope="col">Area</th><th scope="col">Learning level</th><th scope="col">Focus</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">HTML &amp; CSS</th><td>Web development</td><td><span class="level-pill level-growing">Growing</span></td><td>Responsive page design</td></tr>
+                <tr><th scope="row">JavaScript</th><td>Web development</td><td><span class="level-pill">Learning</span></td><td>Interactive fundamentals</td></tr>
+                <tr><th scope="row">Python</th><td>Programming</td><td><span class="level-pill">Learning</span></td><td>Syntax and problem solving</td></tr>
+                <tr><th scope="row">C++</th><td>Programming</td><td><span class="level-pill">Learning</span></td><td>Core language concepts</td></tr>
+                <tr><th scope="row">Git &amp; GitHub</th><td>Developer tools</td><td><span class="level-pill">Learning</span></td><td>Version control basics</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project cards use CSS Grid and lift slightly on hover. -->
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading projects-heading">
+          <div><p class="eyebrow">03 / Selected ideas</p><h2 class="section-title" id="projects-title">Projects with <span>purpose.</span></h2></div>
+          <p class="section-description">Early projects and concepts that reflect what I’m learning and what I’d like to explore next.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-portfolio">
+            <div class="project-art art-browser" aria-hidden="true"><div class="browser-top"><i></i><i></i><i></i><span></span></div><div class="browser-content"><b></b><em></em><em></em><small></small><div></div></div></div>
+            <div class="project-content"><p class="project-number">PROJECT 01 <span>WEB DESIGN</span></p><h3>Personal Portfolio Website</h3><p>A responsive home for my introduction, growing skills and project ideas, built with clear HTML and custom CSS.</p><ul class="tag-list" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>Responsive design</li></ul></div>
+          </article>
+          <article class="project-card project-market">
+            <div class="project-art art-market" aria-hidden="true"><span class="market-spark">✦</span><div class="market-card"><b>Local finds</b><span></span><span></span><span></span></div><div class="market-pin">⌖</div></div>
+            <div class="project-content"><p class="project-number">PROJECT 02 <span>COMMUNITY</span></p><h3>Online Marketplace</h3><p>A website concept that helps local buyers and sellers discover each other and give useful items a second life.</p><ul class="tag-list" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>Product concept</li></ul></div>
+          </article>
+          <article class="project-card project-agri">
+            <div class="project-art art-agri" aria-hidden="true"><div class="sun"></div><div class="field field-back"></div><div class="field field-front"></div><div class="data-label">FIELD DATA <span>↗</span></div></div>
+            <div class="project-content"><p class="project-number">PROJECT 03 <span>AGRI-TECH</span></p><h3>Agriculture Prediction System</h3><p>An early idea using satellite data to suggest suitable crops, fertilizer choices and irrigation needs for a field.</p><ul class="tag-list" aria-label="Technologies"><li>Satellite data</li><li>AI concept</li><li>Agriculture</li></ul></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact form uses browser built-in required and email validation. -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow">04 / Contact</p>
+          <h2 class="section-title" id="contact-title">Have an idea?<br><span>Let’s talk.</span></h2>
+          <p>I’m always glad to connect with people who enjoy learning, building and exploring technology. Send a note and say hello.</p>
+          <a class="contact-email" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+          <p class="form-note">The form is ready for a form service or server endpoint to handle submissions.</p>
+        </div>
+        <form class="contact-form" action="#" method="post">
+          <div class="form-field"><label for="full-name">Full Name</label><input id="full-name" name="name" type="text" autocomplete="name" placeholder="Your name" required></div>
+          <div class="form-field"><label for="email">Email Address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+          <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Tell me a little about what’s on your mind..." required></textarea></div>
+          <button class="button button-primary submit-button" type="submit">Send Message <span aria-hidden="true">↗</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer links are descriptive and use placeholder profile URLs. -->
+  <footer class="site-footer">
+    <div class="container footer-top"><a class="brand" href="#top">Priyansh<span>.</span></a><p>Curious by nature. Creating with code.</p><div class="social-links"><a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div></div>
+    <div class="container footer-bottom"><p>© 2026 Priyansh. All rights reserved.</p><a href="#top">Back to top ↑</a></div>
+  </footer>
+
+  <!-- Fixed back-to-top control; hidden from view until the page is scrolled by CSS-capable browsers. -->
+  <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+</body>
+</html>
+
