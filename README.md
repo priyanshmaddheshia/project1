@@ -44,3 +44,7 @@ This portfolio is published in the [`project1` repository](https://github.com/pr
 
 The separate browser-console quiz is in [`quiz-game/quiz.js`](quiz-game/quiz.js), with run instructions in [`quiz-game/README.md`](quiz-game/README.md).
 
+## PayFlex fintech website
+
+The PayFlex website source is in [`game/fintech/`](game/fintech/), with `index.html`, `style.css`, and `script.js`.
+
