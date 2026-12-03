@@ -40,3 +40,7 @@ The CSS switches to tablet styling at **900 px and below**, and mobile styling a
 
 This portfolio is published in the [`project1` repository](https://github.com/priyanshmaddheshia/project1). Share that repository link with your faculty through the channel they specified. The `index.html` file is at the repository root.
 
+## JavaScript quiz assignment
+
+The separate browser-console quiz is in [`quiz-game/quiz.js`](quiz-game/quiz.js), with run instructions in [`quiz-game/README.md`](quiz-game/README.md).
+
