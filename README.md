@@ -14,7 +14,7 @@ The styling demonstrates selectors, the CSS box model, colors, Google Fonts, tra
 
 ## View the website
 
-1. Open this `portfolio-project` folder in Visual Studio Code.
+1. Open the project folder (or a downloaded copy of this repository) in Visual Studio Code.
 2. Install the **Live Server** extension if it is not already installed.
 3. Right-click `index.html` and select **Open with Live Server**.
 4. Live Server opens the page in your browser. Save a file in VS Code to see the browser refresh.
