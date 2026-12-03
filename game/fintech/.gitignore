@@ -1,0 +1,17 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+.parcel-cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
