@@ -36,10 +36,7 @@ The CSS switches to tablet styling at **900 px and below**, and mobile styling a
 - The contact form has required-field and email-format validation in the browser. Connect a form service or server endpoint if you need it to deliver messages.
 - If using a personal photo, save it in `images/` and update both image paths in `index.html`.
 
-## Submit on GitHub
+## GitHub submission
 
-1. Create a new repository on GitHub, for example `priyansh-portfolio`.
-2. Upload the contents of this folder (`index.html`, `style.css`, `README.md`, and `images/`) to the repository's main branch.
-3. Open the repository page and copy its URL.
-4. Share that URL with your faculty through the channel they specified.
+This portfolio is published in the [`project1` repository](https://github.com/priyanshmaddheshia/project1). Share that repository link with your faculty through the channel they specified. The `index.html` file is at the repository root.
 
